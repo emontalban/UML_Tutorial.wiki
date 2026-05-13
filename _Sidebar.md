@@ -5,10 +5,11 @@
 - 🏷️ [Clasificadores (Classifiers)](Clasificadores-(Classifiers).md)  
 - 📝 [Comentarios-(Notes-Comments)](Comentarios-(Notes-Comments).md)
 - ⏱️ [Estereotipos (Stereotypes)](Estereotipos-(Stereotypes).md)
-
 - 🔗 [Dependencias (Dependencies)](Dependencias-(Dependencies).md)
 - 📦 [Propiedades (Features)](Propiedades-(Features).md)
-🧱 Clases
+- 🧱 [Diagramas estructurales](Diagramas-estructurales.md)
+
+ Clases
 🧬 Objetos
 📡 Interfaces
 🎭 Actores
