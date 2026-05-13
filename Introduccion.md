@@ -18,3 +18,86 @@ Elementos Pricipales de UML
 - Comentarios (Notes / Comments)
 - Dependencias (Dependencies)
 - Propiedades y Funciones
+
+La idea principal es esta:
+
+Antes de crear un diagrama UML, primero decides si quieres representar la estructura del sistema o el comportamiento del sistema.
+
+Y a partir de ahí eliges el tipo de diagrama adecuado.
+
+
+Cuando trabajas con UML existen muchos diagramas distintos, pero no están mezclados al azar. UML los organiza en dos familias principales:
+
+- Diagramas estructurales
+- Diagramas de comportamiento
+- Diagramas estructurales
+
+Los diagramas estructurales muestran cómo está construido el sistema.
+
+Es decir:
+
+- qué clases existen,
+- qué atributos tienen,
+- qué métodos contienen,
+- cómo se relacionan entre sí.
+
+No muestran acciones ni procesos.
+Muestran la arquitectura del sistema.
+
+Ejemplo conceptual:
+```
+Usuario
+- nombre
+- email
+
+Producto
+- precio
+- stock
+```
+Aquí no vemos acciones.
+Solo vemos la estructura interna del sistema.
+
+Por eso se llaman “structural diagrams”.
+
+Los diagramas estructurales se utilizan para representar la arquitectura del sistema. Su objetivo es mostrar cómo están organizadas las clases, objetos y componentes antes de que el programa sea ejecutado.
+
+
+Los diagramas de comportamiento muestran cómo actúa el sistema.
+
+Aquí ya no importa tanto:
+
+- qué tiene una clase,
+
+sino:
+
+- qué hace,
+- cómo interactúa,
+- qué mensajes envía,
+- qué flujo sigue una acción.
+
+Ejemplo conceptual:
+```
+Usuario inicia sesión
+→ el sistema valida contraseña
+→ el sistema responde con acceso permitido
+```
+Eso describe comportamiento.
+
+No habla de estructura interna.
+Habla de acciones y flujo.
+
+Los diagramas de comportamiento se enfocan en representar cómo funciona el sistema durante la ejecución. Permiten modelar interacciones, flujos de trabajo, eventos y comunicación entre distintos elementos.
+
+
+Antes de crear el diagrama, el desarrollador decide:
+
+- mostrar cómo está construido el sistema o quiero mostrar cómo se comporta
+
+Esa decisión reduce muchísimo la complejidad.
+| Tipo                | Qué representa                  |
+| ------------------- | ------------------------------- |
+| Structural Diagrams | cómo está construido el sistema |
+| Behavioral Diagrams | cómo actúa el sistema           |
+
+
+UML separa los diagramas en estructura y comportamiento para facilitar el modelado de sistemas complejos. Algunos diagramas describen la arquitectura del software, mientras que otros muestran cómo interactúan sus componentes durante la ejecución.

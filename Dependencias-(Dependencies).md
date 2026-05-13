@@ -124,3 +124,5 @@ Un carpintero depende de un martillo para trabajar, pero el martillo no forma pa
 El carpintero simplemente lo utiliza cuando lo necesita.
 
 Eso es exactamente una dependencia en UML.
+
+![Dependencias de Uml](assets/dependencias.png)
