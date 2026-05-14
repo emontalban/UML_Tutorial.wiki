@@ -12,14 +12,15 @@
  🔄 Diagramas estructurales
 - 🧱 [Introduccion](Diagramas-estructurales) 
 - 🧭 [Diagrama de Clases](Diagrama-de-clases)
+- 🧭 [Diagrama de despliegue](Diagrama-de-despliegue)
 
 🔄 Diagramas de comportamiento
 - 🧬 [Introduccion](Diagramas-de-comportamiento)
 - 📡 [Diagrama Casos de Uso](Diagrama-Casos-de-Uso)
 - 🎭 [Diagrama de Actividad](Diagrama-de-Actividad)  
 
-🔄 Casos de uso
-🧭 Diagramas
+
+
 ⚙️ Actividades
 
 🌐 Despliegue
