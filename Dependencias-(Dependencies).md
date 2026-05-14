@@ -42,12 +42,12 @@ podría representar una relación estructural más fuerte.
 
 Las dependencias suelen aparecer cuando una clase:
 
-llama métodos de otra
-recibe objetos como parámetros
-utiliza servicios externos
-importa módulos
-accede a APIs
-consume librerías
+- llama métodos de otra
+- recibe objetos como parámetros
+- utiliza servicios externos
+- importa módulos
+- accede a APIs
+- consume librerías
 
 Por ejemplo:
 ```plaintext
