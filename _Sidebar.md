@@ -1,20 +1,20 @@
 [📚 Diagramas UML](Home)
 --- 
 
-- [📘Introducción](Introduccion.md)  
-- 🖼️ [Marcos-(Frames)](Marcos-(Frames).md)  
-- 🏷️ [Clasificadores (Classifiers)](Clasificadores-(Classifiers).md)  
-- 📝 [Comentarios-(Notes-Comments)](Comentarios-(Notes-Comments).md)
-- ⏱️ [Estereotipos (Stereotypes)](Estereotipos-(Stereotypes).md)
-- 🔗 [Dependencias (Dependencies)](Dependencias-(Dependencies).md)
-- 📦 [Propiedades (Features)](Propiedades-(Features).md)
+- [📘Introducción](Introduccion)  
+- 🖼️ [Marcos-(Frames)](Marcos-(Frames))  
+- 🏷️ [Clasificadores (Classifiers)](Clasificadores-(Classifiers))  
+- 📝 [Comentarios-(Notes-Comments)](Comentarios-(Notes-Comments))
+- ⏱️ [Estereotipos (Stereotypes)](Estereotipos-(Stereotypes))
+- 🔗 [Dependencias (Dependencies)](Dependencias-(Dependencies))
+- 📦 [Propiedades (Features)](Propiedades-(Features))
 
  🔄 Diagramas estructurales
-- 🧱 [Introduccion](Diagramas-estructurales.md) 
-- 🧭 [Diagrama de Clases](Diagrama-de-clases.md)
+- 🧱 [Introduccion](Diagramas-estructurales) 
+- 🧭 [Diagrama de Clases](Diagrama-de-clases)
 
 🔄 Diagramas de comportamiento
-- 🧬 [Introduccion](Diagramas-de-comportamiento.md)
+- 🧬 [Introduccion](Diagramas-de-comportamiento)
 
 📡 Interfaces
 🎭 Actores
