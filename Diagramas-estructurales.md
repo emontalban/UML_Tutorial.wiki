@@ -10,125 +10,33 @@ La idea principal es responder preguntas como:
 ¿Qué componentes forman parte de la arquitectura?
 ¿Cómo se organiza el sistema?
 
+Los diagramas estructurales suelen utilizarse durante las fases de diseño y arquitectura del software, ya que permiten visualizar el sistema antes de implementarlo en código.
+
+Gracias a estos diagramas, los equipos pueden:
+
+- planificar la arquitectura,
+- detectar dependencias,
+- organizar responsabilidades,
+- documentar sistemas complejos,
+- y mejorar la comunicación entre desarrolladores.
+
+En muchos proyectos empresariales, UML se utiliza como documentación técnica para representar cómo está construido el sistema incluso antes de comenzar el desarrollo.
+
 Dentro de UML existen varios diagramas estructurales, pero los más importantes son:
 
 - Class Diagram
 - Deployment Diagram
 - Package Diagram
 
-## Class Diagram
+Cada diagrama estructural tiene un propósito diferente:
 
-El Class Diagram es probablemente el diagrama más popular de UML.
+- algunos modelan código y objetos (Class Diagram),
+- otros representan infraestructura (Deployment Diagram),
+- y otros organizan módulos o dependencias (Package Diagram).
 
-Se utiliza para modelar:
-
-- clases,
-- atributos,
-- métodos,
-- relaciones,
-- y estructura de datos del sistema.
-
-Muchas empresas utilizan únicamente diagramas de clases porque permiten comprender rápidamente cómo está construido el software.
+Todos trabajan juntos para ofrecer una visión completa de la estructura del sistema.
 
 
-Un `class diagram ` funciona como el plano arquitectónico del sistema.
-
-Estructura de un Class Diagram
-
-Un diagrama de clases normalmente se divide en tres secciones:
-```
-+----------------------+
-|        Topic         |
-+----------------------+
-| title : String       |
-| slug : String        |
-| createdAt : DateTime |
-+----------------------+
-| topTen()             |
-| featured()           |
-+----------------------+
-```
-Cada sección tiene una función específica:
-
-| Sección        | Propósito               |
-| -------------- | ----------------------- |
-| Parte superior | nombre de la clase      |
-| Parte central  | atributos o propiedades |
-| Parte inferior | operaciones o métodos   |
-
-
-Los atributos representan los datos que almacenará la clase.
-
-Ejemplo:
-```
-title : String
-slug : String
-createdAt : DateTime
-```
-Esto indica:
-
-- el nombre del atributo,
-- y el tipo de dato que utiliza.
-
-Los atributos describen el estado interno de un objeto.
-
-
-La parte inferior contiene las operaciones o funciones que la clase puede ejecutar.
-
-Ejemplo:
-```
-topTen()
-featured()
-```
-Estas operaciones representan comportamiento.
-
-
-UML utiliza símbolos para indicar quién puede acceder a propiedades y métodos.
-| Símbolo | Significado |
-| ------- | ----------- |
-| `+`     | público     |
-| `-`     | privado     |
-| `#`     | protegido   |
-
-
-Ejemplo:
-```
-+ topTen()
-- calculateRanking()
-```
-Aquí:
-
-- `topTen()` puede ser utilizado desde otras clases.
-- `calculateRanking()` solo puede utilizarse internamente.
-
-
-La visibilidad permite controlar el acceso a los elementos internos de una clase, aplicando encapsulación igual que en programación orientada a objetos.
-
-
-Los diagramas de clases encajan muy bien con el modelado de bases de datos.
-
-Por ejemplo:
-```
-Topic
-- title
-- slug
-- createdAt
-```
-Podría convertirse fácilmente en una tabla SQL:
-```
-topics
-- title
-- slug
-- created_at
-```
-Por eso los class diagrams son muy utilizados en:
-
-- diseño backend,
-- bases de datos,
-- APIs,
-- arquitecturas empresariales.
----
-![Diagrama de Clase](assets/diagrama%20de%20clase.png)
 
 
 ## Deployment Diagram
