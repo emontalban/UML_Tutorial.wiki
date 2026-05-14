@@ -1,10 +1,10 @@
 [📚 Diagramas UML](Home)
 --- 
 
-- [📘Introducción](Introduccion)  
-- 🖼️ [Marcos-(Frames)](Marcos-(Frames))  
+- 📘 [Introducción](Introduccion)  
+- 🖼️ [Marcos (Frames)](Marcos-(Frames))  
 - 🏷️ [Clasificadores (Classifiers)](Clasificadores-(Classifiers))  
-- 📝 [Comentarios-(Notes-Comments)](Comentarios-(Notes-Comments))
+- 📝 [Comentarios (Notes & Comments)](Comentarios-(Notes-Comments))
 - ⏱️ [Estereotipos (Stereotypes)](Estereotipos-(Stereotypes))
 - 🔗 [Dependencias (Dependencies)](Dependencias-(Dependencies))
 - 📦 [Propiedades (Features)](Propiedades-(Features))
@@ -15,9 +15,9 @@
 
 🔄 Diagramas de comportamiento
 - 🧬 [Introduccion](Diagramas-de-comportamiento)
+- 📡 [Diagrama Casos de Uso](Diagrama-Casos-de-Uso)
+- 🎭 [Diagrama de Actividad](Diagrama-de-Actividad)  
 
-📡 Interfaces
-🎭 Actores
 🔄 Casos de uso
 🧭 Diagramas
 ⚙️ Actividades
