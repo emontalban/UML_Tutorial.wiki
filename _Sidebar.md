@@ -1,6 +1,6 @@
 📚 Diagramas UML
 
-- 📘 [Introducción](Introduccion.md)  
+- [Introducción](Introduccion.md)  
 - 🖼️ [Marcos-(Frames)](Marcos-(Frames).md)  
 - 🏷️ [Clasificadores (Classifiers)](Clasificadores-(Classifiers).md)  
 - 📝 [Comentarios-(Notes-Comments)](Comentarios-(Notes-Comments).md)
