@@ -4,10 +4,10 @@ A diferencia de los diagramas de comportamiento, que describen acciones y flujos
 
 La idea principal es responder preguntas como:
 
-¿Qué clases existen?
-¿Cómo se relacionan?
-¿Qué atributos contienen?
-¿Qué componentes forman parte de la arquitectura?
+¿Qué clases existen?  
+¿Cómo se relacionan?  
+¿Qué atributos contienen?  
+¿Qué componentes forman parte de la arquitectura?  
 ¿Cómo se organiza el sistema?
 
 Los diagramas estructurales suelen utilizarse durante las fases de diseño y arquitectura del software, ya que permiten visualizar el sistema antes de implementarlo en código.
@@ -96,7 +96,8 @@ Dentro de los nodos pueden existir:
 - componentes.
 
 
-Antes de enviar una aplicación a producción, normalmente pasa por múltiples entornos de validación y pruebas. Los deployment diagrams permiten representar visualmente ese flujo de infraestructura.
+Antes de enviar una aplicación a producción, normalmente pasa por múltiples entornos de validación y pruebas. Los deployment diagrams permiten representar visualmente ese flujo de infraestructura.  
+
 ---
 
 ![Diagrama de Despliegue](assets/diagrama%20de%20despliegue.png)

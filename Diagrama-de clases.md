@@ -37,6 +37,7 @@ Cada sección tiene una función específica:
 | Parte inferior | operaciones o métodos   |
 
 
+
 Los atributos representan los datos que almacenará la clase.
 
 Ejemplo:
@@ -62,6 +63,8 @@ featured()
 ```
 Estas operaciones representan comportamiento.
 
+---
+![Elementos de clase](assets/Elementos-clase.png)
 
 UML utiliza símbolos para indicar quién puede acceder a propiedades y métodos.
 | Símbolo | Significado |
@@ -108,7 +111,7 @@ Por eso los class diagrams son muy utilizados en:
 - APIs,
 - arquitecturas empresariales.
 ---
-![Diagrama de Clase](assets/diagrama%20de%20clase.png)
+![Diagrama de Clase](assets/diagrama-clase.png)
 
 ## Association
 
@@ -273,3 +276,7 @@ posts
 - author_id
 ```
 `author_id` representa la asociación y la multiplicidad entre ambas entidades.
+
+Ejemplo de como seria el diagrama de clase de Twitter.
+
+![Diagrama de clase de twitter](assets/twitter.png)
