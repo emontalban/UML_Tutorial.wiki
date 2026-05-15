@@ -57,9 +57,9 @@ El pedido depende del sistema de pagos para completar una compra.
 
 Si la API de pagos cambia:
 
-nombres de métodos
-parámetros
-autenticación
+- nombres de métodos
+- parámetros
+- autenticación
 
 entonces Pedido probablemente también deberá modificarse.
 
@@ -80,10 +80,10 @@ La flecha apunta hacia el elemento del que se depende.
 
 Las dependencias son fundamentales en arquitectura de software porque ayudan a detectar:
 
-acoplamiento excesivo
-módulos demasiado conectados
-diseño poco mantenible
-riesgo de cambios en cascada
+- acoplamiento excesivo
+- módulos demasiado conectados
+- diseño poco mantenible
+- riesgo de cambios en cascada
 
 Si una clase depende de demasiadas cosas, se vuelve frágil.
 
@@ -125,4 +125,5 @@ El carpintero simplemente lo utiliza cuando lo necesita.
 
 Eso es exactamente una dependencia en UML.
 
+---
 ![Dependencias de Uml](assets/dependencias.png)
