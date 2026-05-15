@@ -20,17 +20,6 @@
 - 📡 [Diagrama Casos de Uso](Diagrama-Casos-de-Uso)
 - 🎭 [Diagrama de Actividad](Diagrama-de-Actividad)  
 - 📐 [Diagrama de secuencia](Diagrama-de-secuencia)
-- 🔒 [Diagrama de maquina](Diagrama-de-maquina)
+- 🔒 [Diagrama de maquina de Estados](Diagrama-de-maquina)
 
 
-
-⚙️ Actividades
-
-🌐 Despliegue
- Modelado
-
-📐 Arquitectura
- Visibilidad y acceso
-🛠️ Herramientas UML
-📚 Buenas prácticas
-🚀 Ejemplos prácticos
