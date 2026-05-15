@@ -20,7 +20,7 @@
 - 📡 [Diagrama Casos de Uso](Diagrama-Casos-de-Uso)
 - 🎭 [Diagrama de Actividad](Diagrama-de-Actividad)  
 - 📐 [Diagrama de secuencia](Diagrama-de-secuencia)
-- 🔒 [Diagrama de paquetes](Diagrama-de-)
+- 🔒 [Diagrama de maquina](Diagrama-de-maquina)
 
 
 
