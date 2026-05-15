@@ -122,7 +122,7 @@ PaymentCompleted
 ```
 En arquitecturas distribuidas o basadas en eventos, los paquetes pueden organizar productores y consumidores de eventos.
 
-
+---
 ![Diagrama de paquete](assets/paquete.png)
 
 
