@@ -30,7 +30,8 @@ Cuando trabajas con UML existen muchos diagramas distintos, pero no están mezcl
 
 - Diagramas estructurales
 - Diagramas de comportamiento
-- Diagramas estructurales
+
+## Diagramas estructurales
 
 Los diagramas estructurales muestran cómo está construido el sistema.
 
@@ -61,7 +62,7 @@ Por eso se llaman “structural diagrams”.
 
 Los diagramas estructurales se utilizan para representar la arquitectura del sistema. Su objetivo es mostrar cómo están organizadas las clases, objetos y componentes antes de que el programa sea ejecutado.
 
-
+## Diagramas de comportamiento
 Los diagramas de comportamiento muestran cómo actúa el sistema.
 
 Aquí ya no importa tanto:
